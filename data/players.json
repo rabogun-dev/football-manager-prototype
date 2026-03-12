@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Mateo Kovacic",
+    "age": 30,
+    "position": "CM",
+    "club": "Manchester City",
+    "overall": 82,
+    "potential": 82,
+    "value_m": 28,
+    "wage_k": 140,
+    "attributes": {
+      "pace": 73,
+      "shooting": 74,
+      "passing": 83,
+      "dribbling": 86,
+      "defending": 70,
+      "physical": 76,
+      "aggression": 72,
+      "work_rate": 84
+    }
+  },
+  {
+    "name": "Benjamin Sesko",
+    "age": 21,
+    "position": "ST",
+    "club": "RB Leipzig",
+    "overall": 79,
+    "potential": 87,
+    "value_m": 32,
+    "wage_k": 55,
+    "attributes": {
+      "pace": 84,
+      "shooting": 80,
+      "passing": 64,
+      "dribbling": 77,
+      "defending": 34,
+      "physical": 84,
+      "aggression": 68,
+      "work_rate": 76
+    }
+  },
+  {
+    "name": "Jorrel Hato",
+    "age": 18,
+    "position": "CB",
+    "club": "Ajax",
+    "overall": 75,
+    "potential": 87,
+    "value_m": 18,
+    "wage_k": 18,
+    "attributes": {
+      "pace": 76,
+      "shooting": 44,
+      "passing": 71,
+      "dribbling": 70,
+      "defending": 78,
+      "physical": 74,
+      "aggression": 74,
+      "work_rate": 82
+    }
+  },
+  {
+    "name": "Martin Baturina",
+    "age": 21,
+    "position": "CAM",
+    "club": "Dinamo Zagreb",
+    "overall": 77,
+    "potential": 86,
+    "value_m": 20,
+    "wage_k": 14,
+    "attributes": {
+      "pace": 74,
+      "shooting": 73,
+      "passing": 79,
+      "dribbling": 82,
+      "defending": 48,
+      "physical": 63,
+      "aggression": 52,
+      "work_rate": 74
+    }
+  },
+  {
+    "name": "Alejandro Balde",
+    "age": 21,
+    "position": "LB",
+    "club": "Barcelona",
+    "overall": 81,
+    "potential": 87,
+    "value_m": 40,
+    "wage_k": 95,
+    "attributes": {
+      "pace": 90,
+      "shooting": 55,
+      "passing": 76,
+      "dribbling": 82,
+      "defending": 77,
+      "physical": 74,
+      "aggression": 69,
+      "work_rate": 88
+    }
+  },
+  {
+    "name": "Luka Sucic",
+    "age": 22,
+    "position": "CM",
+    "club": "RB Salzburg",
+    "overall": 78,
+    "potential": 85,
+    "value_m": 24,
+    "wage_k": 20,
+    "attributes": {
+      "pace": 71,
+      "shooting": 76,
+      "passing": 82,
+      "dribbling": 80,
+      "defending": 62,
+      "physical": 72,
+      "aggression": 58,
+      "work_rate": 79
+    }
+  },
+  {
+    "name": "Giorgio Scalvini",
+    "age": 20,
+    "position": "CB",
+    "club": "Atalanta",
+    "overall": 79,
+    "potential": 88,
+    "value_m": 30,
+    "wage_k": 35,
+    "attributes": {
+      "pace": 74,
+      "shooting": 52,
+      "passing": 74,
+      "dribbling": 68,
+      "defending": 81,
+      "physical": 80,
+      "aggression": 71,
+      "work_rate": 81
+    }
+  },
+  {
+    "name": "Antonio Nusa",
+    "age": 19,
+    "position": "LW",
+    "club": "Club Brugge",
+    "overall": 75,
+    "potential": 86,
+    "value_m": 17,
+    "wage_k": 12,
+    "attributes": {
+      "pace": 87,
+      "shooting": 70,
+      "passing": 72,
+      "dribbling": 82,
+      "defending": 38,
+      "physical": 63,
+      "aggression": 46,
+      "work_rate": 71
+    }
+  }
+]
